@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Sitemap: https://parsamashali.github.io/nextgen-mobile-guide/sitemap.xml
